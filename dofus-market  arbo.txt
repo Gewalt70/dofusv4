@@ -1,0 +1,27 @@
+dofus-market/
+
+├── data/                 # données du jeu (JSON)
+│   ├── items_all.json
+│   ├── items_search.json
+│   ├── recipes.json
+│   ├── drops.json
+│   └── monsters.json
+│
+├── api/                  # endpoints PHP
+│   ├── search.php
+│   ├── item.php
+│   ├── prices.php
+│   └── recipes.php
+│
+├── public/               # site
+│   ├── index.html        # recherche
+│   ├── item.php          # fiche objet
+│   ├── market.php        # graphiques
+│   └── assets/
+│
+├── inc/                  # logique PHP
+│   ├── db.php
+│   └── items_loader.php
+│
+└── sql/
+    └── schema.sql

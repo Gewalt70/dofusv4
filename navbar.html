@@ -1,0 +1,42 @@
+<div class="navbar">
+  <h1>Dofus Data Dashboard</h1>
+  <nav>
+    <a href="#graphique">Graphiques</a>
+    <a href="#ressources">Ressources</a>
+    <a href="liste.php">Liste</a>
+    <input type="text" placeholder="Rechercher un objet..." id="search" oninput="searchItem(this.value)">
+  </nav>
+</div>
+
+<style>
+  .navbar {
+    background-color: #2b2b2b;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+  }
+  .navbar h1 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: #ffffff;
+  }
+  .navbar nav {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+  }
+  .navbar nav a {
+    color: #e5e5e5;
+    text-decoration: none;
+    font-size: 1rem;
+  }
+  .navbar input[type="text"] {
+    padding: 0.4rem 0.6rem;
+    border-radius: 6px;
+    border: none;
+    background: #444;
+    color: #e5e5e5;
+  }
+</style>
